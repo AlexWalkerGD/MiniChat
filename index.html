@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet"
+    />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div id="conteiner">
+        <div id="headerchat"> Chat
+            <button onclick="clearList()"><i class="fas fa-trash trash fa-2x"></i></button>
+        </div>
+        <div id="bodyChat">
+            <ul id = "list">
+                <li id = "message">
+                    <div class="message received">
+                        <p>Here is a space for you to send personal messages</p>
+                        <span class="time">10:32</span>
+                    </div>
+                </li>
+                <li id = "message">
+                    <div class="message received">
+                        <p>Feel free</p>
+                        <span class="time">10:32</span>
+                    </div>
+                </li>
+            </ul>
+            <div id="inputMessage">
+                <input type="text" name="" id="inputM" placeholder="Type a message">
+                <button onclick="sendMessage()"><i class="fas fa-paper-plane fa-lg"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script src="script.js"></script>
+</body>
+</html>

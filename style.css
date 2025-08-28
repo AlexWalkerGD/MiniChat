@@ -1,0 +1,153 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background: rgba(17, 17, 17, 0.904);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+#conteiner{
+    background: rgba(255, 255, 255, 0.904);
+    height: 500px;
+    width: 350px;
+    border-radius: 15px;
+}
+
+#headerchat{
+    height: 20%;
+    width: 94%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    padding-left: 20px;
+    color: rgba(0, 0, 0, 0.750);
+    border-bottom: 2px solid rgba(0, 0, 0, 0.267);
+}
+
+#headerchat button{
+    border: none;
+    cursor: pointer;    
+    padding-right: 20px;
+}
+
+#headerchat i{
+    width: 30px;
+    height: 30px;
+    color: rgba(0, 0, 0, 0.750);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#headerchat i:hover{
+    color: rgba(0, 0, 0, 0.850);
+}
+
+#bodyChat{
+    height: 77%;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    padding-top: 10px;
+}
+
+ul{
+    list-style: none;
+    height: 82%;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+ul li{
+    display: flex;
+    width: 100%;
+}
+
+.message {
+  max-width: 70%;
+  padding: 8px 12px;
+  margin: 3px 0;
+  border-radius: 18px;
+  font-family: "Inter";
+  font-size: 13px;
+}
+
+.message p {
+  margin: 0;
+}
+
+.message .time {
+  display: block;
+  font-size: 11px;
+  color: #ffffff;
+  margin-top: 4px;
+  text-align: right;
+}
+.received {
+  background: #ffffff;
+  color: #000;
+  border-bottom-left-radius: 4px; 
+  align-self: flex-start;
+}
+
+.sent {
+  background: #007bff;
+  color: #fff;
+  border-bottom-right-radius: 4px;
+  margin-left: auto;
+}
+
+#icon{
+    background: red;
+}
+
+#inputMessage{
+    border: 2px solid rgba(0, 0, 0, 0.26);
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 11%;
+}
+
+#inputM{
+    height: 85%;
+    width: 82%;    
+    padding-left: 10px;
+    border: none;    
+    outline: none;  
+}
+
+#inputMessage button{
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px 2px 0 0; 
+    border-radius: 50px;
+    background: rgba(0, 0, 0, 0.46);;
+    border: none;
+    cursor: pointer;
+}
+
+#inputMessage button:hover{
+    background: rgba(0, 0, 0, 0.66);;
+}
+
+#inputMessage i{
+    color: white;
+    font-size: 15px;
+}
